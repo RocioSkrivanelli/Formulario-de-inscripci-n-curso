@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Inscripción - Lenguaje 3</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <h1 class="titulo-materia">Curso de Lenguaje 3 - Ingeniería</h1>
+
+    <div class="contenedor-principal">
+        
+        <div class="tarjeta-formulario">
+            <h2>Formulario de Inscripción</h2>
+            <form id="formCurso">
+                
+                <div class="grupo-campo">
+                    <label>Nombre y Apellido:</label>
+                    <input type="text" id="nombre" placeholder="Ingresar nombre completo">
+                    <span id="errorNombre" class="msg-error"></span>
+                </div>
+
+                <div class="grupo-campo">
+                    <label>DNI (Solo números):</label>
+                    <input type="text" id="dni" placeholder="Ej: 12345678">
+                    <span id="errorDni" class="msg-error"></span>
+                </div>
+
+                <div class="grupo-campo">
+                    <label>Fecha de Nacimiento:</label>
+                    <input type="date" id="fechaNac">
+                    <span id="errorFecha" class="msg-error"></span>
+                </div>
+
+                <div id="mensajeExito" class="msg-exito"></div>
+
+                <button type="submit" class="btn-enviar">Enviar Inscripción</button>
+            </form>
+        </div>
+
+        <div class="tarjeta-encuesta">
+            <h3>Encuesta Complementaria</h3>
+            <p class="descripcion-encuesta">Respondé las siguientes preguntas obligatorias:</p>
+            <button id="btnIniciarPreguntas">Preguntas</button>
+            
+            <div id="contenedorRespuestas" class="bloque-respuestas" style="display: none;"></div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
